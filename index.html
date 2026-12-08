@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071a33">
+  <title>11-Б Класс</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="На початок">
+      <span class="brand-mark">11</span>
+      <span>Б Класс</span>
+    </a>
+    <nav aria-label="Головна навігація">
+      <a class="active" href="#top">Головна</a>
+      <a href="#about">Про нас</a>
+      <a href="#memories">Спогади</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Навчальний рік 2025—2026</p>
+        <h1>Одинадцятий<br><em>Б</em></h1>
+        <p class="intro">Одна команда, багато мрій і історій, які варто пам’ятати.</p>
+        <a class="primary-button" href="#about">Познайомитися <span>↓</span></a>
+      </div>
+
+      <div class="hero-art" aria-label="Класна фотографія">
+        <div class="photo-frame">
+          <div class="photo-placeholder">
+            <div class="photo-year">11-Б</div>
+            <div class="photo-caption">Наші люди · наші моменти</div>
+          </div>
+        </div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Про клас">
+      <article>
+        <strong>28</strong>
+        <span>учнів</span>
+      </article>
+      <article>
+        <strong>11</strong>
+        <span>років разом</span>
+      </article>
+      <article>
+        <strong>∞</strong>
+        <span>спогадів</span>
+      </article>
+    </section>
+
+    <section class="about" id="about">
+      <p class="section-label">Про нас</p>
+      <h2>Ми — не просто клас.<br>Ми — <span>команда.</span></h2>
+      <p>Різні інтереси, спільні перемоги та підтримка одне одного. Саме це робить наш 11-Б особливим.</p>
+    </section>
+
+    <section class="memories" id="memories">
+      <p class="section-label">Наші моменти</p>
+      <h2>Спогади</h2>
+      <div class="memory-grid">
+        <article class="memory-card card-blue"><span>01</span><h3>Разом до мети</h3></article>
+        <article class="memory-card card-gold"><span>02</span><h3>Веселі перемоги</h3></article>
+        <article class="memory-card card-navy"><span>03</span><h3>Незабутні дні</h3></article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
